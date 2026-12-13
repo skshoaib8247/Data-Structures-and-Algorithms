@@ -105,6 +105,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 | [0053-maximum-subarray](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0136-single-number) |
+| [0485-max-consecutive-ones](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
 ## Backtracking
 |  |
 | ------- |
