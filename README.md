@@ -9,6 +9,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 | [0013-roman-to-integer](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0142-linked-list-cycle-ii) |
+| [0205-isomorphic-strings](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 ## String
 |  |
@@ -16,6 +17,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 | [0013-roman-to-integer](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [0709-to-lower-case](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0796-rotate-string) |
