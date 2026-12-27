@@ -1,0 +1,22 @@
+class Solution:
+    def perfectSum(self, arr, target):
+        count = 0
+
+        def fun(index, total):
+            nonlocal count
+
+            # Base condition
+            if index == len(arr):
+                if total == target:
+                    count += 1
+                return
+
+            # Include current element
+            fun(index + 1, total + arr[index])
+
+            # Exclude current element
+            fun(index + 1, total)
+
+        fun(0, 0)
+
+        return count
