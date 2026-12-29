@@ -53,6 +53,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0412-fizz-buzz) |
@@ -62,6 +63,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 | ------- |
 | [0022-generate-parentheses](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -72,6 +74,7 @@ Python solutions to LeetCode problems, focused on DSA and optimized approaches.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/skshoaib8247/Data-Structures-and-Algorithms/tree/master/0509-fibonacci-number) |
 ## Linked List
 |  |
